@@ -706,6 +706,7 @@ boerne-tx.gov,City,City of Boerne,,Boerne,TX,mraute@boerne-tx.gov
 bogalusa.gov,City,City of Bogalusa,,Bogalusa,LA,(blank)
 bogotanj.gov,City,Borough of Bogota,,Bogota,NJ,fcalero@bogotanj.gov
 bogotapolicenj.gov,City,Bogota Police Department,,Bogota,NJ,fcalero@bogotanj.gov
+boguenc.gov,City,"Town of Bogue, NC",,Bogue,NC,(blank)
 boilingspringsnc.gov,City,Town of Boiling Springs,,Shelby,NC,(blank)
 boisblanctownship.gov,City,Bois Blanc Township,,Pointe Aux Pins,MI,(blank)
 boiseidaho.gov,City,City of Boise,,Boise,ID,(blank)
@@ -1178,6 +1179,7 @@ chambersburgpa.gov,City,Borough of Chambersburg,,Chambersburg,PA,adminit@chamber
 chambleega.gov,City,City of Chamblee,,Chamblee,GA,(blank)
 champaign-il.gov,City,City of Champaign,,Champaign,IL,it@champaignil.gov
 champaignil.gov,City,City of Champaign,,Champaign,IL,it@champaignil.gov
+champaigntownship.gov,City,Champaign Township,,Champaign,IL,(blank)
 champlinmn.gov,City,City of Champlin,,Champlin,MN,(blank)
 chandleraz.gov,City,City of Chandler,,Chandler,AZ,IT-SecurityNotifications@chandleraz.gov
 chandlerazpd.gov,City,City of Chandler Police Department,,Chandler,AZ,CPD.Admin@chandleraz.gov
@@ -1277,6 +1279,7 @@ chinookmt.gov,City,City of Chinook,,Chinook,MT,itsupport@chinookmt.gov
 chinopd.gov,City,Chino Police Department,,Chino,CA,(blank)
 chinovalleyaz.gov,City,Town of Chino Valley,,Chino Valley,AZ,security@chinoaz.net
 chippewafalls-wi.gov,City,City of Chippewa Falls,,Chippewa Falls,WI,utility@chippewafalls-wi.gov
+chisagocitymn.gov,City,City of Chisago City,,Chisago City,MN,(blank)
 chisholmmn.gov,City,City of Chisholm,,Chisholm,MN,(blank)
 chittenango.gov,City,Village of Chittenango,,Chittenango,NY,(blank)
 chnh.gov,City,Town of Center Harbor,,Center Harbor,NH,(blank)
@@ -1778,9 +1781,11 @@ cityofnorphlet.gov,City,City of Norphlet,,Norphlet,AR,(blank)
 cityofnorthern.gov,City,City of Northern,,Northern,MN,(blank)
 cityofnorthvillemi.gov,City,City of Northville,,Northville,MI,(blank)
 cityofnorwalkoh.gov,City,City of Norwalk,,Norwalk,OH,(blank)
+cityofnorwoodmo.gov,City,City of Norwood,,Norwood,MO,(blank)
 cityofnovi.gov,City,City of Novi,,Novi,MI,helpdesk@cityofnovi.org
 cityofnovi-mi.gov,City,City of Novi,,Novi,MI,helpdesk@cityofnovi.org
 cityofnowthen.gov,City,City of Nowthen,,Nowthen,MN,(blank)
+cityofnyamn.gov,City,City of Norwood Young America,,Norwood Young America,MN,(blank)
 cityofoakgroveheightsar.gov,City,CITY OF OAK GROVE HEIGHTS,,PARAGOULD,AR,(blank)
 cityofoakleyks.gov,City,City of Oakley,,Oakley,KS,security@cityofoakleyks.gov
 cityofoakparkga.gov,City,City of Oak Park,,Lyons,GA,cityclerk@cityofoakparkga.gov
@@ -2651,6 +2656,7 @@ eastfishkillny.gov,City,Town Of East Fishkill,,Hopewell Junction,NY,support@east
 eastfordct.gov,City,Town of Eastford,,Eastford,CT,wade.manuilow@savageweb.net
 eastgranbyct.gov,City,Town of East Granby,,East Granby,CT,(blank)
 eastgrandforks.gov,City,City of East Grand Forks,,East Grand Forks,MN,security@eastgrandforks.gov
+eastgreenbushpolice.gov,City,East Greenbush Police Department,,Rensselaer,NY,(blank)
 eastgreenwichri.gov,City,Town Of East Greenwich,,East Greenwich,RI,(blank)
 eastgrmi.gov,City,City of East Grand Rapids,,Grand Rapids,MI,webmaster@eastgr.org
 eastgulllake.gov,City,City of East Gull Lake,,East Gull Lake,MN,(blank)
@@ -3395,7 +3401,7 @@ granbyny.gov,City,Town of Granby,,Fulton,NY,(blank)
 granbyvt.gov,City,Town of Granby,,Granby,VT,(blank)
 grandblanctwpmi.gov,City,Grand Blanc Township - ISD,,Grand Blanc,MI,security@twp.grand-blanc.mi.us
 grandchutewi.gov,City,Town of Grand Chute,,Grand Chute,WI,netadmin@grandchutewi.gov
-grandfieldok.gov,City,"Grandfield, City of",,Grandfield,OK,grandman@pldi.net
+grandfieldok.gov,City,"Grandfield, City of",,Grandfield,OK,cmgrandfield@pldi.net
 grandislandne.gov,City,City of Grand Island,,Grand Island,NE,dotgovabuse@grand-island.com
 grandislandny.gov,City,Town of Grand Island,,Grand Island,NY,(blank)
 grandislevt.gov,City,Grand Isle Town,,GRAND ISLE,VT,m.boutin@grandislevt.gov
@@ -4469,7 +4475,7 @@ lawrenceburgtn.gov,City,City of Lawrenceburg,,Lawrenceburg,TN,webmaster@lawrence
 lawrenceks.gov,City,"City of Lawrence, KS",,Lawrence,KS,security@lawrenceks.gov
 lawrenceny.gov,City,Incorporated Village of Lawrence,,Lawrence,NY,(blank)
 lawrencepa.gov,City,Lawrence Township Board of Supervisors,,Clearfield,PA,(blank)
-lawrencevillega.gov,City,City of Lawrenceville,,Lawrenceville,GA,security@lawrencevillega.org
+lawrencevillega.gov,City,City of Lawrenceville,,Lawrenceville,GA,itsecurity@lawrencevillega.org
 lawrencewi.gov,City,Town of Lawrence,,De Pere,WI,aschmitt@appletontech.com
 lawsonmo.gov,City,"City of Lawson, MO",,Lawson,MO,adminassist@lawsonmo.gov
 lawsonmopd.gov,City,City of Lawson MO,,Lawson,MO,lawsonpd@lawsonmopd.gov
@@ -6712,7 +6718,7 @@ rosemeadca.gov,City,City of Rosemead,,Rosemead,CA,bkim@rosemeadca.gov
 rosemountmn.gov,City,City of Rosemount,,Rosemount,MN,logan.martin@ROSEMOUNTMN.GOV
 rosenbergtx.gov,City,City of Rosenberg,,Rosenberg,TX,security@rosenbergtx.gov
 roseny.gov,City,Town of Rose,,North Rose,NY,(blank)
-rosetwpoaklandmi.gov,City,Rose Township,,Holly,MI,(blank)
+rosetwpoaklandmi.gov,City,Rose Township,,Holly,MI,kshelly@social-effect.com
 roseville-mi.gov,City,City of Roseville,,Roseville,MI,caustin@roseville-mi.gov
 rosevillemn.gov,City,City of Roseville,,Roseville,MN,(blank)
 rosevilleoh.gov,City,Village of Roseville,,Roseville,OH,kasey@kellycreativetech.com
@@ -7977,6 +7983,7 @@ townofgenevany.gov,City,Town of Geneva,,Geneva,NY,(blank)
 townofgermantownwi.gov,City,TOWN OF GERMANTOWN,,NEW LISBON,WI,techsec@townofgermantown.com
 townofghent.gov,City,Town of Ghent,,Ghent,NY,(blank)
 townofgibsonwi.gov,City,Town of Gibson,,Mishicot,WI,security@townofgibsonwi.gov
+townofgilbertar.gov,City,Town of Gilbert Arkansas,,Gilbert,AR,(blank)
 townofgilcrest.gov,City,Town of Gilcrest,,Gilcrest,CO,(blank)
 townofglenville.gov,City,Town of Glenville,,Glenville,NY,rkirkham@townofglenville.org
 townofglenvillepd.gov,City,Glenville Police Department,,Glenville,NY,(blank)
@@ -8662,7 +8669,7 @@ vandenbroekwi.gov,City,Town of Vandenbroek,,Kaukauna,WI,clerk@vandenbroekwi.gov
 vanetten.gov,City,Town of Van Etten,,Van Etten,NY,tovclerk@htva.net
 vanmeteria.gov,City,"City of Van Meter, Iowa",,Van Meter,IA,ManagedOne@hbs.net
 vantx.gov,City,City of Van,,Van,TX,edoering@vantexas.org
-varickny.gov,City,Town Of Varick,,ROMULUS,NY,(blank)
+varickny.gov,City,Town Of Varick,,ROMULUS,NY,varclerk@yahoo.com
 vasamn.gov,City,Vasa Township,,Welch,MN,clerk@vasamn.gov
 vbhil.gov,City,Village of Barrington Hills,,Barrington Hills,IL,(blank)
 vbtmidda.gov,City,Van Buren Township Downtown Development Authority,,Van Buren Township,MI,alerts@vbtmi.gov
@@ -8844,6 +8851,7 @@ villageofharriman.gov,City,Village of Harriman,,HARRIMAN,NY,(blank)
 villageofhaverstraw.gov,City,Village of Haverstraw,,Haverstraw,NY,(blank)
 villageofhempsteadny.gov,City,Inc. Village of Hemsptead,,Hemsptead,NY,(blank)
 villageofhempsteadpdny.gov,City,Hempstead Village Police Department,,Hempstead,NY,cgiardino@villageofhempsteadpdny.gov
+villageofherkimerny.gov,City,Village of Herkimer,,Herkimer,NY,(blank)
 villageofherman.gov,City,Village of Herman,,Herman,NE,security@villageherman.com
 villageofhixton.gov,City,Village of Hixton,,Hixton,WI,(blank)
 villageofholley.gov,City,Village of Holley,,HOLLEY,NY,(blank)
@@ -9166,6 +9174,7 @@ washmo.gov,City,City of Washington Missouri,,Washington,MO,(blank)
 watabmn.gov,City,Watab Township,,Sauk Rapids,MN,watabsecurity@domain.gov
 wataugatx.gov,City,"City of Watauga, TX",,Watauga,TX,mis@wataugatx.org
 watchungnj.gov,City,Borough of Watchung,,Watchung,NJ,(blank)
+watchungpd.gov,City,Watchung Police Department,,Watchung,NJ,btownley@watchungpd.com
 waterboromaine.gov,City,Town of Waterboro,,East Waterboro,ME,(blank)
 waterboro-me.gov,City,"Town of Waterboro, Maine",,East Waterboro,ME,(blank)
 waterburyct.gov,City,City of Waterbury,,Waterbury,CT,(blank)
@@ -11289,7 +11298,7 @@ littlerivercircuitclerkar.gov,County,Little River Circuit Clerk,,Ashdown,AR,(bla
 livingstoncountyil.gov,County,Livingston County,,Pontiac,IL,(blank)
 livingstoncountymo.gov,County,Livingston County,,Chillicothe,MO,(blank)
 livingstoncountyny.gov,County,Livingston County,,Geneseo,NY,itsrenewals@livingstoncountyny.gov
-livingstonparishla.gov,County,Livingston Parish Government,,Livingston,LA,BMartin@lpgov.com
+livingstonparishla.gov,County,Livingston Parish Government,,Livingston,LA,BMartin@livingstonparishla.gov
 livingstonsheriffny.gov,County,Livingston County Sheriff,,Geneseo,NY,itsrenewals@livingstoncountyny.gov
 llanocounty.gov,County,Llano County,,Llano,TX,(blank)
 logancircuitclerkar.gov,County,Logan County Circuit Clerk,,Paris,AR,support@univodata.com
@@ -11314,7 +11323,7 @@ loraincountyohio.gov,County,Lorain County Board of Commissioners,,Elyria,OH,it@l
 loraincountyprosecutor.gov,County,Lorain County Prosecutor's Office,,elyria,OH,(blank)
 loraincountytreasurer.gov,County,Lorain County Treasurer,,Elyria,OH,itcrowd@lcauditor.com
 losalamosnm.gov,County,Los Alamos County,,Los Alamos,NM,systems.team@lacnm.us
-lotwcounty.gov,County,LAKE OF THE WOODS COUNTY,,Baudette,MN,(blank)
+lotwcounty.gov,County,LAKE OF THE WOODS COUNTY,,Baudette,MN,help@lotw.on.spiceworks.com
 loudoncounty-tn.gov,County,"Loudon County, Tennessee Government",,Loudon,TN,(blank)
 loudonsheriff.gov,County,Loudon County Sheriff's Office,,Lenoir City,TN,(blank)
 loudouncountyva.gov,County,Loudoun County Government,,Leesburg,VA,(blank)
@@ -11904,7 +11913,7 @@ popecountymn.gov,County,Pope County,,GLENWOOD,MN,christopher.stowe@popecountymn.
 portagecounty-oh.gov,County,Portage County,,Ravenna,OH,(blank)
 portageohvets.gov,County,Portage County Veteran Services,,Ravenna,OH,(blank)
 portagetreasureroh.gov,County,Portage County Treasurer,,Ravenna,OH,(blank)
-portercountyin.gov,County,Porter County Government,,Valparaiso,IN,director@portercountyin.gov
+portercountyin.gov,County,Porter County Government,,Valparaiso,IN,support@portercountyin.gov
 poseycountyin.gov,County,Posey County,,Mount Vernon,IN,(blank)
 pottawatomiecountyok.gov,County,"Pottawatomie County, Oklahoma",,Shawnee,OK,james.bishop@pottawatomiecountyok.gov
 pottawattamie.gov,County,"Pottawattamie County, Iowa",,Council Bluffs,IA,infosec@pottcounty-ia.gov
@@ -11915,6 +11924,7 @@ pottcountysheriff.gov,County,Pottawattamie County,,Council Bluffs,IA,akava@sheri
 pottercountypa.gov,County,Potter County,,Coudersport,PA,(blank)
 pottercountytexasvotes.gov,County,Potter County Elections,,Amarillo,TX,helpdesk@co.potter.tx.us
 pottia.gov,County,Pottawattamie County,,Council Bluffs,IA,infosec@pottcounty-ia.gov
+powellcountyky.gov,County,Powell County Fiscal Court,,Stanton,KY,(blank)
 powellcountymt.gov,County,Powell County Montana,,Deer Lodge,MT,acooley@powellcountymt.gov
 powercounty.gov,County,Power County,,American Falls,ID,it.operations@powercounty.gov
 poweshiekcountyiowa.gov,County,Poweshiek County,,Montezuma,IA,(blank)
@@ -14153,38 +14163,38 @@ uscirf.gov,Federal - Legislative,U.S. Commission on International Religious Free
 america250.gov,Federal - Legislative,U.S. Semiquincentennial Commission,United States Semiquincentennial Commission,Alexandria,VA,domain_security@america250.gov
 usa250.gov,Federal - Legislative,U.S. Semiquincentennial Commission,United States Semiquincentennial Commission,Washington,DC,domain_security@america250.gov
 ussemiquincentennial.gov,Federal - Legislative,U.S. Semiquincentennial Commission,United States Semiquincentennial Commission,Alexandria,VA,domain_security@america250.gov
-billion-stay-chair.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-body-again-result.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-community-day-paper.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-company-summer-her.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-control-off-them.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-debate-marriage.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-eat-will-somebody.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-end-let-let-memory.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-enter-check-special.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-fund-owner-hot-half.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-guy-within-beat-day.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-himself-draw-bill.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-home-water-address.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-hotel-short-rich.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-instead-across-such.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-lot-natural.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-magazine-or-quite.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-mind-more-as-wait.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-organization.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-parent-effect-wide.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-physical-sure-rich.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-school-recognize.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-sea-station-top.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-service-actually.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-seven-result.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-short-visit-toward.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-sit-ago-behavior.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-spring-opportunity.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-stand-anything-guy.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-theory-resource.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-value-real.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
-we-magazine-figure.gov,Federal,Wish You Were Here,,Olsonstad,CA,(blank)
+above-too-ability.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+across-fire-purpose.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+admit-child-word.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+another-manage.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+attack-others-they.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+a-walk-analysis.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+believe-party-stay.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+cut-fill-lay.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+data-i-many-great.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+different-trade.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+event-bit-try-stand.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+experience-since.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+generation-herself.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+give-relate-similar.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+here-worker-young.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+hospital-drop-table.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+idea-around-those.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+i-must-money-be.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+kitchen-debate-fill.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+nature-read-rather.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+night-another-just.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+option-election-to.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+report-commercial.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+seem-finally-during.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+star-focus-that.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+stop-page-huge-at.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+teacher-entire.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+these-him.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+throw-another.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+west-stuff-father.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+word-type-create.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
+world-go-by-at.gov,Federal,Wish You Were Here,,Juliaton,NV,(blank)
 itis.gov,Federal,Smithsonian Institution,,Herndon,VA,abuse@si.edu
 smithsonian.gov,Federal,Smithsonian Institution,,Herndon,VA,abuse@si.edu
 ahidta.gov,Interstate,Appalachia HIDTA,,London,KY,security@ahidta.org
@@ -14551,7 +14561,7 @@ denco911.gov,Special district,Denco Area 9-1-1 District,,Lewisville,TX,support@d
 denniswaterdistrict.gov,Special district,Dennis Water District,,South Dennis,MA,website.security@denniswaterdistrict.gov
 dentcountyhealth.gov,Special district,Dent County Health Center,,Salem,MO,admin@dentcohealth.org
 dentoncountyesd1.gov,Special district,Denton County Emergency Services District #1,,Argyle,TX,help@dentoncountyesd1.gov
-dentoncountyesd2.gov,Special district,Denton County Emergency Services District No. 2,,Argyle,TX,(blank)
+dentoncountyesd2.gov,Special district,Denton County Emergency Services District No. 2,,Argyle,TX,help@dentoncountyesd1.gov
 destinfire.gov,Special district,Destin Fire Control District,,Destin,FL,(blank)
 detcog.gov,Special district,Deep East Texas Council of Governments (DETCOG),,Lufkin,TX,smunlin@detcog.gov
 dewitthousingil.gov,Special district,DeWitt County Housing Authority,,Clinton,IL,sbecker@lazerwareinc.com
@@ -15773,7 +15783,7 @@ dccourt.gov,State or territory,Superior Court of DC,,Washington,DC,(blank)
 dccourts.gov,State or territory,Superior Court of DC,,Washington,DC,(blank)
 dccrts.gov,State or territory,Superior Court of DC,,Washington,DC,itsecurity@dccsystem.gov
 dccsystem.gov,State or territory,Superior Court of DC,,Washington,DC,david.simpson@dcsc.gov
-dc.gov,State or territory,Government of the District of Columbia,,Washington,DC,istech@co.davis.ut.us
+dc.gov,State or territory,Government of the District of Columbia,,Washington,DC,soc@dc.gov
 dcisas.gov,State or territory,Government of the District of Columbia,,Washington,DC,soc@dc.gov
 dcradio.gov,State or territory,OCTFME,,Washington,DC,(blank)
 dcsc.gov,State or territory,Superior Court of DC,,Washington,DC,(blank)
